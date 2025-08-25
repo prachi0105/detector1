@@ -1,0 +1,152 @@
+ :root {
+      --bg: #1e1e1e;
+      --text: #e0e0e0;
+      --primary: #4fc3f7;
+      --input-bg: #2a2a2a;
+    }
+
+    body {
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      margin: 0;
+      padding: 0;
+      transition: 0.3s;
+    }
+
+    /* Navbar */
+    .navbar {
+      background: var(--bg);
+      padding: 15px;
+      font-size: 22px;
+      font-weight: bold;
+      color: var(--primary);
+      box-shadow: 0 4px 6px rgba(0,0,0,0.3);
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    .navbar button#themeToggle {
+      font-size: 10px;
+      padding: 2px 6px;
+      border-radius: 4px;    
+      border: none;
+      background: var(--primary);
+      color: var(--bg);
+      cursor: pointer;
+      margin-left: auto;
+    }
+
+    .container {
+      background: #1a1a2e;
+      padding: 30px;
+      border-radius: 15px;
+      max-width: 600px;
+      margin: 40px auto;
+      box-shadow: 0 0 20px 5px rgba(79, 195, 247, 0.4);
+      text-align: center;
+      transition: 0.3s;
+    }
+
+    h1 { color: var(--primary); margin-bottom: 15px; }
+
+    select, input[type="file"], input[type="url"], textarea, input[type="text"], input[type="email"], input[type="tel"], button {
+      padding: 12px;
+      margin: 12px 0;
+      border-radius: 8px;
+      border: 2px solid var(--primary);
+      background: var(--input-bg);
+      color: var(--text);
+      width: 90%;
+      font-size: 15px;
+    }
+
+    button { font-weight: bold; transition: 0.3s; }
+    button:hover { background: #29b6f6; transform: scale(1.05); }
+
+    #result { margin-top: 25px; font-size: 20px; font-weight: bold; }
+    .loading { margin-top: 20px; display: none; }
+
+    .spinner {
+      border: 5px solid var(--input-bg);
+      border-top: 5px solid var(--primary);
+      border-radius: 50%;
+      width: 50px;
+      height: 50px;
+      animation: spin 1s linear infinite;
+      margin: auto;
+    }
+
+    @keyframes spin { 0% { transform: rotate(0deg);} 100% { transform: rotate(360deg);} }
+
+    .progress-bar {
+      width: 0%;
+      height: 12px;
+      background: var(--primary);
+      margin: 10px 0;
+      border-radius: 6px;
+      transition: width 0.2s linear;
+    }
+
+    .log { font-size: 14px; margin-top: 10px; text-align: left; }
+
+    .history table {
+      width: 100%; border-collapse: collapse; margin-top: 10px; text-align: center;
+      transition: 0.3s;
+    }
+
+    table, th, td { border: 1px solid var(--primary); }
+    th, td { padding: 10px; font-size: 14px; }
+    th { background: var(--input-bg); color: var(--primary); }
+    .success { color: #2ecc71; }
+    .error { color: #e74c3c; }
+
+    /* Light Mode */
+    body.light {
+      --bg: #f5f5f5;
+      --text: #121212;
+      --primary: #0077cc;
+      --input-bg: #e0e0e0;
+    }
+
+    body.light .container { background: #ffffff; box-shadow: 0 0 20px 5px rgba(0,119,204,0.2); }
+    body.light select, body.light input, body.light textarea, body.light button { background: var(--input-bg); color: var(--text); border-color: var(--primary); }
+    body.light th { background: #d0d0d0; color: var(--primary); }
+    body.light td { background: #e0e0e0; color: var(--text); }
+    body.light td.success { color: #2ecc71; }
+    body.light td.error { color: #e74c3c; }
+    body.light .navbar { background: #ffffff; color: var(--primary); box-shadow: 0 4px 6px rgba(0,0,0,0.1); }
+    body.light .navbar button#themeToggle { background: var(--primary); color: #ffffff; }
+
+    /* Hide pages */
+    .page { display: none; }
+    .page.active { display: block; }
+
+    /* Feedback Modal */
+    #feedbackModal {
+      display: none;
+      position: fixed;
+      top: 0; left: 0; right: 0; bottom: 0;
+      background: rgba(0,0,0,0.7);
+      justify-content: center;
+      align-items: center;
+      z-index: 1000;
+    }
+    #feedbackModal .modal-content {
+      background: var(--bg);
+      padding: 20px;
+      border-radius: 12px;
+      max-width: 400px;
+      width: 90%;
+      text-align: center;
+    }
+    #feedbackModal input, #feedbackModal textarea, #feedbackModal button {
+      width: 90%;
+      margin: 8px 0;
+      padding: 10px;
+      border-radius: 8px;
+      border: 2px solid var(--primary);
+      background: var(--input-bg);
+      color: var(--text);
+    }

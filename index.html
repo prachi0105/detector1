@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SBI Fake APK Detector</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- Home Page -->
+<div id="homePage" class="page active">
+  <div class="navbar">
+    🏦 Fake Banking APK Detector
+    <button id="themeToggle">🌙</button>
+  </div>
+
+  <div class="container">
+    <h1>🔍 Detect Fake Banking APK</h1>
+    <p>Select your bank, upload an APK or paste a download link to verify.</p>
+
+    <select id="bankSelect">
+      <option value="">-- Select Bank --</option>
+      <option>SBI (YONO)</option>
+      <option>ICICI Bank (iMobile)</option>
+      <option>HDFC Bank (HDFC MobileBanking)</option>
+      <option>Axis Bank (Axis Mobile)</option>
+      <option>Bank of Baroda (M-Connect Plus)</option>
+      <option>Punjab National Bank (PNB ONE)</option>
+      <option>Canara Bank (CANDI)</option>
+      <option>Bank of India (BOI Mobile)</option>
+      <option>Union Bank of India (Vyom)</option>
+      <option>IDBI Bank (GO Mobile+)</option>
+      <option>IDFC FIRST Bank</option>
+      <option>Indian Bank (IndOASIS)</option>
+      <option>Federal Bank (FedMobile)</option>
+      <option>RBL Bank (MoBank)</option>
+      <option>South Indian Bank (SIB Mirror+)</option>
+      <option>Central Bank of India (Cent Mobile)</option>
+      <option>IndusInd Bank (INDIE)</option>
+      <option>J&K Bank (mPay Delight+)</option>
+      <option>Karnataka Bank (KBL mPay Plus)</option>
+      <option>Karur Vysya Bank (KVBL Mobile)</option>
+      <option>Yes Bank (YES Mobile)</option>
+      <option>TMB (eConnect+)</option>
+      <option>City Union Bank</option>
+      <option>Dhanlaxmi Bank (DhanSmart)</option>
+      <option>Nainital Bank</option>
+      <option>CSB Bank (CSB Mobile+)</option>
+      <option>UCO Bank</option>
+      <option>Bank of Maharashtra</option>
+      <option>Punjab & Sind Bank</option>
+      <option>PSCB Bank</option>
+      <option>AU Small Finance Bank</option>
+      <option>Equitas Small Finance Bank</option>
+      <option>Ujjivan Small Finance Bank</option>
+      <option>Jana Small Finance Bank</option>
+      <option>ESAF Small Finance Bank</option>
+      <option>Fincare Small Finance Bank</option>
+      <option>NESFB</option>
+      <option>Suryoday SFB</option>
+      <option>Utkarsh SFB</option>
+      <option>Capital SFB</option>
+      <option>Airtel Payments Bank</option>
+      <option>Paytm Payments Bank</option>
+      <option>IPPB</option>
+      <option>Jio Payments Bank</option>
+    </select><br>
+
+    <input type="file" id="apkFile" accept=".apk"><br>
+    <input type="url" id="apkLink" placeholder="Paste APK Download Link (https://...)"/><br>
+
+    <button id="scanBtn">🚀 Scan Now</button>
+    <button id="reportBtn">📝 Submit Report</button>
+    <button id="feedbackBtn">💬 Feedback</button>
+    <button id="clearHistoryBtn">🗑 Clear History</button>
+
+    <div class="loading" id="loading">
+      <div class="spinner"></div>
+      <div class="progress-bar" id="progressBar"></div>
+      <div class="log" id="scanLog"></div>
+    </div>
+
+    <div id="result"></div>
+  </div>
+
+  <div class="container history">
+    <h2>📜 Scan History</h2>
+    <table id="historyTable">
+      <tr><th>Time</th><th>Bank</th><th>File/Link</th><th>Result</th></tr>
+    </table>
+  </div>
+</div>
+
+<!-- Report Page -->
+<div id="reportPage" class="page">
+  <div class="container">
+    <h1>📝 Submit Report</h1>
+    <p>Provide details about the suspicious APK:</p>
+
+    <input type="email" id="reportEmail" placeholder="Email"><br>
+    <input type="tel" id="reportPhone" placeholder="Phone Number"><br>
+    <input type="url" id="reportPath" placeholder="APK Download Path/Link"><br>
+    <textarea id="reportText" rows="6" placeholder="Describe the issue/complaint..."></textarea><br>
+    <button id="submitReportBtn">Submit Report</button>
+    <button id="backHomeBtn">Back Home</button>
+  </div>
+</div>
+
+<!-- Feedback Modal -->
+<div id="feedbackModal">
+  <div class="modal-content">
+    <h2>📣 Submit Feedback</h2>
+    <input type="text" id="feedbackName" placeholder="Your Name"><br>
+    <input type="email" id="feedbackEmail" placeholder="Email"><br>
+    <textarea id="feedbackText" rows="5" placeholder="Your feedback..."></textarea><br>
+    <button id="submitFeedbackBtn">Submit</button>
+    <button id="closeFeedbackBtn">Close</button>
+  </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
